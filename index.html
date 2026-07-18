@@ -4,14 +4,16 @@
 <head>
 
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>✦ Donde Siempre Vuelve Mi Corazón ✦</title>
+<title>VIERNES 17 DE JULIO DEL 2026 - CARTA (CAP XIII)</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
+
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
 
 <style>
 
@@ -24,237 +26,301 @@ box-sizing:border-box;
 body{
 
 background:
-radial-gradient(circle at top,#39291c 0%,#221811 45%,#150f0b 100%);
-
-font-family:'Cormorant Garamond',serif;
-
-display:flex;
-justify-content:center;
-align-items:center;
+radial-gradient(circle at center,#5c4327 0%,#352112 45%,#170d08 100%);
 
 min-height:100vh;
 
-padding:45px;
+font-family:'Cormorant Garamond',serif;
+
+padding:60px 20px;
+
+overflow-x:hidden;
 
 }
 
-.book-page{
+body::before{
+
+content:"";
+
+position:fixed;
+
+inset:0;
+
+background:
+repeating-linear-gradient(
+90deg,
+rgba(255,255,255,.015),
+rgba(255,255,255,.015) 3px,
+transparent 3px,
+transparent 80px
+);
+
+opacity:.35;
+
+pointer-events:none;
+
+}
+
+.book{
+
+max-width:950px;
+
+margin:auto;
+
+background:#4b2816;
+
+border-radius:18px;
+
+padding:28px;
+
+box-shadow:
+0 25px 60px rgba(0,0,0,.65);
+
+border:6px solid #8f693d;
 
 position:relative;
 
-width:min(900px,100%);
+}
 
-padding:70px 70px 130px;
+.cover-title{
 
-background:
-linear-gradient(180deg,#f9f2e2,#f1e6ce,#ebdcc2);
+text-align:center;
 
-border:2px solid #c8ae7a;
+font-family:'Cinzel',serif;
 
-box-shadow:
-0 0 65px rgba(0,0,0,.55),
-inset 0 0 90px rgba(124,95,56,.12);
+font-size:2rem;
 
-overflow:hidden;
+color:#f7d98d;
+
+letter-spacing:3px;
+
+text-shadow:
+0 2px 0 #7b582c,
+0 0 12px rgba(255,217,141,.35);
+
+margin-bottom:22px;
 
 }
 
-.book-page::before{
+.page{
+
+background:
+linear-gradient(#f9f0d9,#efe1bf);
+
+border-radius:10px;
+
+padding:65px;
+
+position:relative;
+
+box-shadow:
+inset 0 0 30px rgba(0,0,0,.12);
+
+}
+
+.page::before{
 
 content:"";
 
 position:absolute;
 
-top:18px;
-left:18px;
-right:18px;
-bottom:18px;
+inset:0;
 
-border:1px solid rgba(149,112,62,.35);
+background-image:
+radial-gradient(rgba(90,70,40,.05) 1px,transparent 1px);
+
+background-size:18px 18px;
+
+opacity:.55;
+
+pointer-events:none;
 
 }
 
-.book-page::after{
-
-content:"❦";
+.corner{
 
 position:absolute;
 
-top:27px;
-right:30px;
+font-size:44px;
 
-font-size:30px;
+color:#b08a45;
 
-color:#b89d68;
-
-opacity:.45;
+opacity:.7;
 
 }
 
-.ornament{
+.c1{top:15px;left:22px;}
+.c2{top:15px;right:22px;transform:rotate(90deg);}
+.c3{bottom:15px;left:22px;transform:rotate(-90deg);}
+.c4{bottom:15px;right:22px;transform:rotate(180deg);}
+
+.header{
 
 text-align:center;
 
-font-size:24px;
-
-letter-spacing:8px;
-
-color:#8d6842;
-
-margin-bottom:25px;
+margin-bottom:55px;
 
 }
 
-.book-title{
+.header h1{
 
-text-align:center;
+font-family:'Cinzel',serif;
 
-font-size:18px;
+font-size:2rem;
 
-letter-spacing:3px;
+line-height:1.5;
 
-text-transform:uppercase;
+color:#5b3213;
 
-color:#694b2b;
-
-margin-bottom:18px;
-
-}
-
-.chapter{
-
-text-align:center;
-
-font-size:34px;
-
-font-weight:600;
-
-letter-spacing:3px;
-
-color:#4d3520;
-
-margin-bottom:12px;
+margin-bottom:22px;
 
 }
 
 .date{
 
-text-align:center;
+font-size:1rem;
 
-font-size:17px;
+color:#7b5c2e;
 
 letter-spacing:1px;
 
-color:#7c5d37;
-
-margin-bottom:50px;
-
 }
 
-.content{
-
-border:1px dashed rgba(150,113,63,.45);
-
-background:rgba(255,255,255,.12);
-
-padding:45px 35px;
-
-text-align:center;
-
-line-height:2;
-
-font-size:22px;
-
-font-style:italic;
-
-color:#5a4127;
-
-}
-
-.content strong{
-
-font-size:24px;
-
-font-style:normal;
-
-}
-
-#countdown{
+.greeting{
 
 margin-top:35px;
 
-font-size:42px;
+font-family:'Cormorant Garamond',serif;
 
-font-weight:bold;
+font-size:3rem;
 
-letter-spacing:4px;
+color:#7b4323;
 
-color:#7a2d2d;
-
-}
-
-.count-text{
-
-margin-top:18px;
-
-font-size:18px;
-
-font-style:normal;
-
-color:#6d5130;
+margin-bottom:28px;
 
 }
 
-.status{
+p{
 
-margin-top:45px;
+font-size:1.35rem;
+
+line-height:2.05;
+
+text-align:justify;
+
+color:#4d3520;
+
+margin-bottom:22px;
+
+}
+
+.first::first-letter{
+
+font-size:5rem;
+
+float:left;
+
+line-height:.9;
+
+padding-right:10px;
+
+font-family:'Cinzel',serif;
+
+color:#8d5a2d;
+
+}
+
+strong{
+
+font-weight:700;
+
+}
+
+.divider{
 
 text-align:center;
 
-font-size:18px;
+font-size:26px;
 
-line-height:1.9;
+margin:35px 0;
+
+color:#9b7643;
+
+}
+
+.page-turn{
+
+margin:55px auto 25px;
+
+text-align:center;
+
+}
+
+.page-turn-text{
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:1.25rem;
+
+color:#7a5b39;
+
+line-height:1.8;
+
+margin-bottom:28px;
 
 font-style:italic;
 
-color:#6b4d2d;
-
 }
 
-.seal{
+.page-corner{
 
-margin:55px auto 0;
+display:inline-flex;
 
-width:78px;
+align-items:center;
 
-height:78px;
+justify-content:center;
 
-border-radius:50%;
+width:170px;
 
-background:
-radial-gradient(circle at 30% 30%,#a43d3d,#6d1919 70%);
+height:70px;
 
-border:4px solid #d5b37a;
+background:linear-gradient(145deg,#f8f0dc,#ead8b3);
 
-box-shadow:
-0 8px 15px rgba(0,0,0,.25),
-inset 0 0 12px rgba(255,255,255,.15);
+border:2px solid #c9a36b;
 
-}
+text-decoration:none;
 
-.page-number{
+color:#6b4725;
 
-position:absolute;
+font-family:'Cinzel',serif;
 
-bottom:28px;
-
-right:42px;
-
-font-size:17px;
+font-size:.9rem;
 
 letter-spacing:2px;
 
-color:#765737;
+clip-path:polygon(0 0,100% 0,100% 75%,82% 100%,0 100%);
+
+box-shadow:
+0 10px 25px rgba(0,0,0,.18);
+
+transition:.35s;
+
+}
+
+.page-corner:hover{
+
+transform:translateY(-5px) rotate(-2deg);
+
+box-shadow:
+0 18px 35px rgba(0,0,0,.28);
+
+}
+
+.page-corner span{
+
+padding:0 12px;
+
+text-align:center;
 
 }
 
@@ -264,67 +330,438 @@ color:#765737;
 
 <body>
 
-<div class="book-page">
+<div class="book">
 
-<div class="ornament">
-
-✦ ❦ ✦ ❦ ✦ ❦ ✦
-
-</div>
-
-<div class="book-title">
+<div class="cover-title">
 
 ✦ Donde Siempre Vuelve Mi Corazón ✦
 
 </div>
 
-<div class="chapter">
+<div class="page">
 
-Capítulo XIII
+<div class="corner c1">❦</div>
+<div class="corner c2">❦</div>
+<div class="corner c3">❦</div>
+<div class="corner c4">❦</div>
 
-</div>
+<div class="header">
 
-<div class="date">
+<h1>
 
-Viernes 17 de julio de 2026 • Noche
-
-</div>
-
-<div class="content">
-
-<strong>
-
-El próximo capítulo permanece guardado entre páginas antiguas, esperando el momento de revelar sus secretos...
-
-</strong>
+<strong>CAPÍTULO XIII</strong>
 
 <br><br>
 
-La pluma aún descansa sobre el papel mientras el tiempo prepara una nueva historia para este libro que nunca deja de recordar.
+<strong>
 
-<div id="countdown">
+DONDE EL AMOR APRENDE A PROTEGER ANTES QUE A TEMER
 
-00:00:00
+</strong>
 
-</div>
+</h1>
 
-<div class="count-text">
+<div class="date">
 
-El siguiente capítulo será descubierto cuando llegue la hora marcada.
-
-</div>
+<strong>Viernes, 17 de julio del 2026 – Noche</strong>
 
 </div>
 
-<div class="status">
+</div>
 
-✦ Algunas historias necesitan que el tiempo pase lentamente para que cada palabra encuentre su lugar perfecto. ✦
+<div class="greeting">
+
+MON AMOUR:
 
 </div>
 
-<div class="seal"></div>
+<p class="first">
 
-  
+Hay capítulos que no nacen para contar grandes hazañas, sino para inmortalizar aquellos pequeños instantes que, aunque duren apenas unos segundos, revelan la verdadera naturaleza de un corazón enamorado. Las antiguas páginas de este viejo libro conocen bien ese secreto, porque el amor no siempre habla con palabras dulces ni se demuestra únicamente con abrazos, besos o promesas bajo un cielo lleno de estrellas. A veces aparece de la forma más silenciosa posible: en esa necesidad inexplicable de cuidar a la persona que le da sentido a todos los días. Y esta noche quiero dejar escrito precisamente eso.
+
+</p>
+
+<p>
+
+Mi amor hermoso... Mientras escribo estas líneas vuelvo una y otra vez a recordar lo que pasó ayer en el colegio. Es curioso cómo, entre tantas personas, tantos ruidos y tantos momentos, mi memoria decidió guardar uno muy específico. Aquel instante en el que comenzó el problema entre Giovani y Harold.
+
+</p>
+
+<p>
+
+Quizá para muchos solo fue una discusión más. Quizá para otros únicamente un espectáculo. Pero para mí fue el momento en que mi corazón reaccionó antes incluso de que mi mente pudiera pensar. Porque en cuanto vi lo que estaba pasando, no pensé en quién tenía la razón, ni en quién iba a ganar, ni siquiera en detenerlos. Lo único que cruzó por mi cabeza fuiste tú.
+
+</p>
+
+<p>
+
+Recuerdo que, casi sin darme cuenta, ya estaba preparado para jalarte hacia atrás si aquello empeoraba. Mi única intención era alejarte de todo. Quería que estuvieras lejos de cualquier golpe, de cualquier empujón, de cualquier cosa que pudiera lastimarte. Y quiero que sepas algo que quizá nunca te había dicho con tanta claridad: no era miedo... era amor.
+
+</p>
+
+<div class="divider">
+
+❦
+
+  </div>
+
+<p>
+
+Porque cuando uno ama de verdad, hay un instinto que aparece sin pedir permiso. Un impulso que hace que todo lo demás pierda importancia. Sinceramente, si ellos querían seguir peleando, era asunto de ellos. No me correspondía decidir lo que iban a hacer. Pero tú... tú sí eres mi responsabilidad dentro de mi corazón.
+
+</p>
+
+<p>
+
+Tú eres la persona cuya sonrisa intento cuidar todos los días. Tú eres la razón por la que muchas veces permanezco atento incluso cuando parece que estoy distraído. Tal vez no siempre lo notas, pero cuando estamos juntos, una parte de mí está pendiente de ti constantemente. De que estés bien. De que no te sientas incómoda. De que nadie te haga sentir mal. De que nada pueda robarte esa tranquilidad que tanto amo ver en tus ojos.
+
+</p>
+
+<p>
+
+Y aunque probablemente nunca tenga la fuerza suficiente para detener todos los problemas del mundo, siempre voy a intentar que ninguno de ellos llegue hasta ti si está en mis manos evitarlo. Porque desde que llegaste a mi vida descubrí que protegerte no significa creer que eres débil. Significa reconocer que eres el tesoro más valioso que tengo. Y aquello que uno considera un tesoro... lo cuida con todo el corazón.
+
+</p>
+
+<div class="divider">
+
+❦
+
+</div>
+
+<p>
+
+Ayer también fue uno de esos días que guardaremos para siempre entre las páginas más bonitas de nuestra historia. Nuestro mesiversario. Otro capítulo que Dios permitió que escribiéramos juntos. Otro mes donde seguimos demostrando que el amor también se construye con paciencia, con detalles, con tiempo y con el deseo constante de hacer feliz al otro.
+
+</p>
+
+<p>
+
+Hay algo que quiero confesarte esta noche. Cuando viste la sorpresa que preparé para ti, probablemente pensaste que había sido algo espontáneo. La verdad es muy diferente. Llevaba una semana completa preparándolo. Durante esos días fui imaginando cada detalle una y otra vez. Pensaba qué podía hacer para sorprenderte, qué podía escribir, qué podía crear para que sintieras, aunque fuera por un instante, todo el amor que vive dentro de mí.
+
+</p>
+
+<p>
+
+Hubo momentos en los que cambié ideas. Otros en los que repetí cosas porque sentía que todavía podían quedar más bonitas. Y todo eso lo hice en silencio, porque guardar el secreto también hacía parte de la sorpresa. Quería llegar a nuestro día especial sabiendo que había preparado algo únicamente para ti. Algo que naciera desde el fondo de mi corazón.
+
+</p>
+
+<p>
+
+Porque tú nunca has sido una fecha más en mi calendario. Tú eres la razón por la que cada diecisiete tiene un brillo distinto. La razón por la que espero con ilusión cada nuevo mes. La razón por la que me emociona preparar detalles incluso muchos días antes, simplemente imaginando tu reacción.
+
+</p>
+
+<div class="divider">
+
+❦
+
+</div>
+
+<p>
+
+Y créeme... verte feliz siempre hace que todo el esfuerzo desaparezca por completo. Si tuviera que empezar otra vez, volvería a dedicar esa semana entera. Y si fuera necesario dedicar un mes completo para regalarte una sonrisa, también lo haría. Porque cuando se trata de ti, nunca siento que estoy perdiendo el tiempo. Al contrario. Siento que estoy invirtiendo mi vida en la persona correcta.
+
+</p>
+
+<p>
+
+Mi niña hermosa... no sé cuántos capítulos tendrá este viejo libro cuando el tiempo siga avanzando. No sé cuántas noches más escribiré con el corazón completamente abierto. Lo único que sé es que deseo que cada una de esas páginas siga teniendo tu nombre. Que cada recuerdo siga llevándonos el uno al otro. Que cada mesiversario siga encontrándome con la misma ilusión del primero. Y que nunca deje de existir ese impulso que ayer volvió a aparecer dentro de mí... ese deseo inmenso de protegerte incluso antes de pensar en mí.
+
+</p>
+
+<p>
+
+Porque si algún día alguien me preguntara cómo se siente amar de verdad, creo que no necesitaría responder con una definición. Simplemente recordaría aquel instante en el colegio, cuando todo mi corazón solo tenía un objetivo: asegurarme de que tú estuvieras bien.
+
+</p>
+
+<p>
+
+Y entendería, una vez más, que amarte es exactamente eso. Elegirte. Cuidarte. Admirarte. Sorprenderte. Buscar tu felicidad incluso en los detalles que nadie ve. Y escribir cada noche un nuevo capítulo para que, cuando el tiempo pase y nuestras manos tengan algunas arrugas más, podamos abrir este viejo libro y descubrir que, desde el principio, nuestra historia siempre estuvo escrita con el mismo idioma...
+
+</p>
+
+<p>
+
+El idioma de un amor que jamás dejó de crecer. Un amor que encuentra su fuerza en los pequeños gestos, que protege antes de tener miedo, que prepara sorpresas en silencio solo para ver una sonrisa aparecer en tu rostro y que, sin importar cuántos años pasen, seguirá encontrando en ti el lugar más bonito donde descansar. Porque tú eres el capítulo favorito que la vida escribió para mí, la historia que nunca quiero terminar y la mujer con la que sueño seguir llenando este viejo libro hasta que no queden páginas en blanco.
+
+</p>
+
+<p style="text-align:center;">
+
+<strong>
+
+Con todo el amor que existe en mi alma.
+
+<br><br>
+
+El hombre que seguirá preparándote sorpresas en silencio, que siempre buscará protegerte y que cada día encuentra una razón más para enamorarse de ti. ❤️
+
+</strong>
+
+</p>
+
+<hr style="
+margin:55px auto;
+width:82%;
+border:none;
+border-top:1px solid rgba(120,85,40,.35);
+">
+
+<style>
+
+/*==========================
+GRABADO FINAL
+==========================*/
+
+.book-quote{
+
+margin:0 auto 55px;
+max-width:760px;
+padding:28px 36px;
+
+border:2px solid rgba(176,138,69,.45);
+border-radius:10px;
+
+background:rgba(255,248,228,.45);
+
+position:relative;
+
+}
+
+.book-quote::before{
+
+content:"❦";
+
+position:absolute;
+
+top:-18px;
+left:50%;
+
+transform:translateX(-50%);
+
+background:#efe1bf;
+
+padding:0 14px;
+
+font-size:26px;
+
+color:#9b7643;
+
+}
+
+.book-quote p{
+
+margin:0;
+
+text-align:center;
+
+font-size:1.45rem;
+
+line-height:2;
+
+color:#8b3dff;
+
+font-family:'Cormorant Garamond',serif;
+
+text-shadow:
+0 0 5px rgba(171,92,255,.45),
+0 0 10px rgba(171,92,255,.35),
+0 0 18px rgba(171,92,255,.28);
+
+}
+
+</style>
+
+<div class="book-quote">
+
+<p>
+
+<strong>
+
+Los antiguos escritores decían que un amor verdadero no se reconoce por la intensidad con la que pronuncia un "te amo", sino por la tranquilidad que es capaz de regalarle al corazón que más ama. Se descubre en ese impulso de proteger antes incluso de pensar en uno mismo; en los detalles que se preparan durante días sin esperar aplausos; en las sorpresas que nacen en silencio y en esa necesidad tan profunda de cuidar una sonrisa como si fuera el tesoro más valioso del universo. Si algún día este viejo libro llega a ser abierto muchos años después, deseo que quien lea estas páginas comprenda que aquí no solo quedó escrita una historia de amor, sino la prueba de que existió un corazón que encontró su mayor felicidad en hacer sentir segura, feliz y profundamente amada a la mujer que cambió para siempre su destino. Porque desde el instante en que llegaste a mi vida entendí que mi lugar favorito no era un sitio, sino una persona; que mi paz tenía tu voz, que mi futuro llevaba tu nombre y que cada nuevo capítulo solo tendría sentido mientras pudiera seguir escribiéndolo a tu lado.
+
+<br><br>
+
+✨ <span style="font-size:1.65rem;">VALERIA PETRO VILLAZÓN</span> ❤️
+
+</strong>
+
+</p>
+
+</div>
+
+<style>
+
+/*=========================================
+SELLO DE CERA
+=========================================*/
+
+.seal-container{
+
+display:flex;
+
+justify-content:center;
+
+margin:45px 0 15px;
+
+}
+
+.wax-seal{
+
+width:165px;
+height:165px;
+
+border-radius:50%;
+
+text-decoration:none;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+text-align:center;
+
+padding:18px;
+
+font-family:'Cinzel',serif;
+
+font-size:.82rem;
+
+font-weight:700;
+
+letter-spacing:1px;
+
+color:#fff7ff;
+
+background:
+radial-gradient(circle at 35% 30%,
+#d88cff 0%,
+#a93fff 45%,
+#6d179f 75%,
+#4c0c74 100%);
+
+border:5px solid #f2d89d;
+
+box-shadow:
+0 12px 25px rgba(0,0,0,.35),
+inset 0 3px 10px rgba(255,255,255,.25),
+inset 0 -8px 15px rgba(0,0,0,.25);
+
+transition:.35s ease;
+
+}
+
+.wax-seal:hover{
+
+transform:scale(1.08) rotate(-2deg);
+
+}
+
+.ribbon{
+
+width:6px;
+
+height:95px;
+
+background:linear-gradient(#b3884d,#f4dca6,#b3884d);
+
+margin:0 auto;
+
+border-radius:5px;
+
+}
+
+.end-message{
+
+margin-top:28px;
+
+text-align:center;
+
+font-family:'Great Vibes',cursive;
+
+font-size:2.3rem;
+
+color:#7b4323;
+
+}
+
+.page-number{
+
+margin-top:40px;
+
+text-align:center;
+
+font-family:'Cinzel',serif;
+
+font-size:.95rem;
+
+letter-spacing:5px;
+
+color:#9a7742;
+
+}
+
+</style>
+
+<div class="seal-container">
+
+<a
+class="wax-seal"
+target="_blank"
+href="https://j8753741-eng.github.io/Viernes-17-de-julio-del-2026---poema/">
+
+📜<br>
+
+ABRIR EL<br>
+
+POEMA DE<br>
+
+ESTA NOCHE
+
+</a>
+
+</div>
+
+<div class="page-turn">
+
+<p class="page-turn-text">
+
+<strong>
+
+Hay recuerdos que el tiempo intenta borrar; este quedará escrito para siempre porque nació del deseo más puro de mi corazón: cuidarte y hacerte feliz.
+
+</strong>
+
+</p>
+
+<a href="https://j8753741-eng.github.io/Sabado-18-de-julio-del-2026---CARTA-cap-XIV/"
+class="page-corner">
+
+<span>
+
+✦ Pasar la página ✦
+
+</span>
+
+</a>
+
+</div>
+
+<div class="ribbon"></div>
+
+<div class="end-message">
+
+<strong>
+
+Mientras este viejo libro conserve una sola página en blanco, siempre habrá un nuevo motivo para seguir escribiéndote cuánto te amo.
+
+</strong>
+
+</div>
+
 <div class="page-number">
 
 ❦ &nbsp; XIII &nbsp; ❦
@@ -333,65 +770,7 @@ El siguiente capítulo será descubierto cuando llegue la hora marcada.
 
 </div>
 
-<script>
-
-const fechaObjetivo = new Date("2026-07-17T21:30:00");
-
-function actualizarContador(){
-
-    const ahora = new Date();
-
-    const diferencia = fechaObjetivo.getTime() - ahora.getTime();
-
-    if(diferencia <= 0){
-
-        document.getElementById("countdown").innerHTML = "✦ Ya disponible ✦";
-        return;
-
-    }
-
-    const dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
-
-    const horas = Math.floor((diferencia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-
-    const minutos = Math.floor((diferencia % (1000 * 60 * 60)) / (1000 * 60));
-
-    const segundos = Math.floor((diferencia % (1000 * 60)) / 1000);
-
-
-    let texto = "";
-
-
-    if(dias > 0){
-
-        texto += String(dias).padStart(2,"0") + "d ";
-
-    }
-
-
-    texto +=
-
-        String(horas).padStart(2,"0") + ":" +
-
-        String(minutos).padStart(2,"0") + ":" +
-
-        String(segundos).padStart(2,"0");
-
-
-    document.getElementById("countdown").textContent = texto;
-
-
-}
-
-
-actualizarContador();
-
-
-setInterval(actualizarContador,1000);
-
-
-</script>
-
+</div>
 
 </body>
 
